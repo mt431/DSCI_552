@@ -1,0 +1,10 @@
+pandas
+ipykernel
+nbclient
+nbformat
+matplotlib
+scikit-learn
+numpy
+xgboost
+imbalanced-learn
+notebook
