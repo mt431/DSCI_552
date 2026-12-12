@@ -1,0 +1,6 @@
+ipykernel==7.4.0
+Pillow==13.0.0
+tensorflow>=2.21,<3
+numpy>=1.26
+matplotlib>=3.8
+scikit-learn>=1.4
